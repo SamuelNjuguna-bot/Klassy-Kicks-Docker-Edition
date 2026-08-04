@@ -1,0 +1,235 @@
+.products_main_div {
+  box-shadow: 1px 3px 8px 2px rgba(0, 0, 0, 0.79);
+  -webkit-box-shadow: 1px 3px 8px 2px rgba(0, 0, 0, 0.79);
+  -moz-box-shadow: 1px 3px 8px 2px rgba(0, 0, 0, 0.79);
+  margin: 20px;
+  min-height: 100vh;
+}
+
+.prodDetailsCardMain {
+  display: flex;
+  background-color: #d3d3d3;
+  max-height: inherit;
+  justify-content: center;
+  gap: 5px;
+}
+
+.prodimage {
+  margin-top: 40px;
+}
+
+.prodImg-Image {
+  margin-top: 40px;
+  max-width: 50vh;
+}
+.prodImg-Image-img {
+  object-fit: cover;
+  object-position: center;
+  width: 100%;
+}
+
+.ShoeName {
+  display: flex;
+  font-size: 2rem;
+  font-weight: 700;
+  justify-content: center;
+  text-transform: capitalize;
+}
+.otherProductDetails {
+  display: flex;
+  flex-direction: column;
+  background-color: #d3d3d3;
+  height: 60vh;
+  margin-top: 39px;
+  gap: 40px;
+}
+
+.productDetailsdiv {
+  display: flex;
+  flex-direction: column;
+}
+
+.productdetailsexerpt {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-style: italic;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: orange;
+}
+
+.productDetailsdiv p {
+  font-size: 3rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.customerChoicedetails {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.customerChoicedetails p {
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-align: center;
+  margin: 0 10px;
+  text-transform: capitalize;
+}
+.customerChoicedetails input {
+  margin: 0 10px;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 0;
+}
+input {
+  text-align: center;
+}
+input::placeholder {
+  text-align: center;
+  font-size: 1rem;
+}
+
+.productsBtn {
+  font-size: 1rem;
+  padding: 7px 0;
+  margin: 0 150px;
+  border-radius: 10px;
+}
+
+.productsBtn:hover {
+  background-color: #ff1493;
+  color: whitesmoke;
+}
+
+.loader {
+  display: flex;
+  justify-content: center;
+}
+
+.color-div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0;
+  gap: 40px;
+}
+.color-add-header {
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+.color-btn {
+  padding: 5px;
+  transition: all 1s;
+}
+.color-btn:hover {
+  cursor: pointer;
+  background-color: #ff1493;
+  border: none;
+  color: white;
+}
+/* Alignment */
+select {
+  padding: 5px;
+  border-radius: 5px;
+  margin: 0 10px;
+  border: none;
+  max-width: 280px;
+  width: 100%;
+}
+.Quantity {
+  max-width: 280px;
+  width: 100%;
+}
+.product-details-input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+}
+
+@media screen and (max-width: 50rem) {
+  .products_main_div {
+    max-height: 110vh;
+  }
+  .prodDetailsCardMain {
+    flex-direction: column-reverse;
+    gap: 0;
+  }
+
+  .otherProductDetails {
+    height: 35vh;
+    margin-top: 0;
+    gap: 0px;
+  }
+  .productDetailsdiv p {
+    font-size: 2rem;
+  }
+  .productdetailsexerpt {
+    margin-top: 0;
+    font-size: 1.5rem;
+  }
+
+  .price {
+    font-size: 1.5rem;
+  }
+
+  .prodimage {
+    max-height: 30vh;
+  }
+  .prodimage {
+    margin-top: 0;
+    max-height: inherit;
+  }
+  .prodImg-Image-img {
+    object-fit: cover;
+    object-position: center;
+    width: 100%;
+    max-height: 100%;
+  }
+
+  .ShoeName {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 37.5rem) {
+  .otherProductDetails {
+    margin-bottom: 5px;
+    height: 30vh;
+  }
+  .productDetailsdiv p {
+    font-size: 1.5rem;
+  }
+  .productdetailsexerpt {
+    margin-top: 0;
+    font-size: 1.2rem;
+  }
+
+  .price {
+    font-size: 1.5rem;
+  }
+
+  .productsBtn {
+    font-size: 1rem;
+    padding: 7px 0;
+    margin: 0 50px;
+    margin-top: 5px;
+  }
+}
+
+@media screen and (max-height: 56.25rem) {
+  .otherProductDetails {
+    height: 40vh;
+  }
+}

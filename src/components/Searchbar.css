@@ -1,0 +1,167 @@
+.mainNav {
+  margin: 0 20px;
+  border: none;
+  display: flex;
+  justify-content: space-around;
+  align-content: center;
+  border-radius: 5px;
+  background-color: whitesmoke;
+  height: 60px;
+  box-shadow: 1px 4px 9px 0px rgba(0, 0, 0, 0.43);
+  -webkit-box-shadow: 1px 4px 9px 0px rgba(0, 0, 0, 0.43);
+  -moz-box-shadow: 1px 4px 9px 0px rgba(0, 0, 0, 0.43);
+}
+
+.auth {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.auth-button {
+  border-radius: 10px;
+  font-size: 1rem;
+  background-color: #e34a9c;
+  height: 90%;
+  color: white;
+  padding: 0 5px;
+  align-content: center;
+}
+.auth-button button {
+  font-weight: 700;
+}
+
+.moreFlex {
+  display: flex;
+  flex-direction: row;
+  gap: 3px;
+  padding: 8px 0;
+}
+.moreflex-btn {
+  background-color: #e34a9c;
+  border-radius: 10px;
+  padding: 9px 0;
+  align-content: center;
+  font-size: 1rem;
+  color: white;
+}
+
+.search-div {
+  display: flex;
+  margin: 0 20px;
+  height: 50px;
+  position: relative;
+  align-content: center;
+  align-items: center;
+  justify-content: center;
+}
+.search {
+  border: none;
+  height: 40px;
+  position: absolute;
+  align-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  right: 0;
+  border-radius: 10px;
+}
+
+.searchButton:hover {
+  cursor: pointer;
+  color: #ff1493;
+}
+
+.search:focus {
+  outline-color: #ff1493;
+}
+.auth-button:hover {
+  background-color: #ff1493;
+  cursor: pointer;
+}
+ul {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 40px;
+}
+li {
+  list-style: none;
+  color: #ff1493;
+  padding: 5px;
+}
+li:hover {
+  background-color: #ff1493;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+.hamburger-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hamburger {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  height: 32px;
+  width: 32px;
+  z-index: 10;
+  display: none;
+}
+.burger {
+  align-content: center;
+  width: 32px;
+  height: 4px;
+  border-radius: 10px;
+  background-color: black;
+  transform-origin: 1px;
+  transition: all 0.3s linear;
+}
+.blank {
+  display: none;
+}
+.show {
+  display: none;
+}
+
+.moreflex-btn:hover {
+  background-color: #ff1493;
+}
+@media screen and (max-width: 62.5em) {
+  .mainNav {
+    box-shadow: none;
+    border-radius: none;
+    margin-bottom: 1px;
+  }
+  .hamburger {
+    display: flex;
+  }
+  .moreFlex {
+    display: none;
+  }
+  .auth {
+    width: 70%;
+    justify-content: space-around;
+  }
+  ul {
+    display: none;
+  }
+  .show {
+    margin: 0 20px;
+    border: none;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    height: 300px;
+  }
+  .nav-links {
+    font-size: 1.5rem;
+    color: #ff1493;
+  }
+  .blank {
+    display: none;
+  }
+}

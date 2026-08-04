@@ -1,0 +1,130 @@
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 200px;
+}
+.purchased_main_div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 50px 20px;
+  flex-wrap: wrap;
+}
+.purchased_product_main_div {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  height: 450px;
+  justify-content: center;
+  align-items: center;
+  margin: 5px;
+}
+
+.purchasedImageWrapper {
+  height: 350px;
+  width: 400px;
+}
+.purchasedImageWrapper img {
+  width: 100%;
+  height: 340px;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+  object-fit: cover;
+}
+.purchased-description-details p {
+  text-align: center;
+}
+.purchased-product-name {
+  font-size: 25px;
+  font-weight: 700;
+}
+.purchased-description-details {
+  font-size: 20px;
+  font-weight: 500;
+}
+.purchased {
+  display: flex;
+  margin-top: 10px;
+  justify-content: center;
+}
+.purchased-price {
+  font-size: 24px;
+  color: orange;
+}
+
+.clearHistory {
+  float: right;
+  margin-right: 20px;
+}
+
+.View {
+  float: left;
+  margin-left: 20px;
+}
+.View button {
+  padding: 10px;
+  background-color: #ff1493;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  transition: all 1.5s;
+}
+.View button :hover {
+  background-color: #e46fad;
+  cursor: pointer;
+}
+
+.clearHistory button {
+  padding: 10px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+.clearHistory :hover {
+  cursor: pointer;
+  background-color: rgb(236, 102, 102);
+}
+
+.isClearExerpt {
+  color: rgb(112, 103, 103);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (max-width: 54.625em) {
+  .purchased-product-name {
+    font-size: 15px;
+    font-weight: 700;
+  }
+
+  .purchased-price {
+    font-size: 15px;
+    color: orange;
+  }
+  .purchased_main_div {
+    flex-wrap: wrap;
+  }
+  .purchased_product_main_div {
+    width: 300px;
+  }
+}
+
+@media screen and (max-width: 43.75em) {
+  .purchased_product_main_div {
+    width: 250px;
+  }
+}
+@media screen and (max-width: 37.5em) {
+  .purchased_product_main_div {
+    width: 400px;
+  }
+}
+
+@media screen and (max-width: 31.25em) {
+  .purchased_product_main_div {
+    width: 400px;
+  }
+}

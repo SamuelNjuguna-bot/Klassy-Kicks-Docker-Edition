@@ -1,0 +1,143 @@
+.mycart-products {
+  display: flex;
+  margin: 20px 20px;
+  justify-content: space-evenly;
+  box-shadow: -1px 3px 13px 0px rgba(0, 0, 0, 0.75);
+  -webkit-box-shadow: -1px 3px 13px 0px rgba(0, 0, 0, 0.75);
+  -moz-box-shadow: -1px 3px 13px 0px rgba(0, 0, 0, 0.75);
+  padding: 2px;
+}
+.mycart-product-description {
+  /* background-color: red; */
+  display: flex;
+  flex-direction: row;
+}
+
+.mycart-product-description-image {
+  max-height: 30vh;
+  max-width: 30vh;
+  width: 100%;
+}
+.mycart-product-description-image img {
+  max-height: inherit;
+  max-width: inherit;
+  object-fit: cover;
+}
+
+.mycart-proceed-to-payment {
+  /* background-color: green; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.mycart-product-description-excerpt-Header {
+  text-transform: capitalize;
+  font-family: Cambria;
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 4px;
+}
+.mycart-proceed-to-payment-p {
+  font-size: 1.4rem;
+  font-weight: 300;
+  font-family: Cambria;
+  text-align: center;
+}
+.mycart-product-description-excerpt-p {
+  font-size: 1.4rem;
+  font-weight: 300;
+  font-family: Cambria;
+  text-align: center;
+}
+.mycart-proceed-to-payment-remove-item-btn {
+  padding: 5px;
+  background-color: red;
+  font-size: 1.2rem;
+  border-radius: 7px;
+  border: none;
+  color: white;
+  margin-top: 30px;
+  transition: all 1s;
+}
+.mycart-proceed-to-payment-Mpesa-btn {
+  padding: 5px;
+  background-color: green;
+  font-size: 1.2rem;
+  border-radius: 7px;
+  border: none;
+  color: white;
+  margin-bottom: 30px;
+  transition: all 1s;
+}
+
+.mycart-proceed-to-payment-price {
+  color: orange;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.dialogueInput {
+  padding: 5px;
+}
+.mycart-proceed-to-payment-Mpesa-btn:hover {
+  cursor: pointer;
+  box-shadow: 1px 0px 7px 6px rgba(0, 245, 24, 0.83);
+  -webkit-box-shadow: 1px 0px 7px 6px rgba(0, 245, 24, 0.83);
+  -moz-box-shadow: 1px 0px 7px 6px rgba(0, 245, 24, 0.83);
+}
+.mycart-proceed-to-payment-remove-item-btn:hover {
+  cursor: pointer;
+  box-shadow: 1px 0px 7px 6px rgba(245, 14, 14, 0.83);
+  -webkit-box-shadow: 1px 0px 7px 6px rgba(245, 14, 14, 0.83);
+  -moz-box-shadow: 1px 0px 7px 6px rgba(245, 14, 14, 0.83);
+}
+
+@media screen and (max-width: 43.75rem) {
+  .mycart-products {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .mycart-product-description {
+    justify-content: center;
+  }
+  .mycart-product-description-excerpt-Header {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 1px;
+    text-align: center;
+  }
+  .mycart-product-description-excerpt {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+  }
+  .mycart-product-description-image {
+    max-height: 25vh;
+  }
+  .mycart-proceed-to-payment-remove-item-btn {
+    margin-top: 20px;
+  }
+  .mycart-proceed-to-payment-Mpesa-btn {
+    margin-bottom: 20px;
+  }
+}
+
+.purchasesNavbar {
+  display: flex;
+  margin: 20px;
+  justify-content: space-evenly;
+}
+@media screen and (max-width: 28.8125em) {
+  .purchasesNavbar {
+    margin: 10px;
+    gap: 4px;
+    padding: 2px;
+  }
+  .purchasesNavbar Button {
+    padding: 0px;
+  }
+}

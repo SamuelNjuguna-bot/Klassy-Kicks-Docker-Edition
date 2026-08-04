@@ -1,0 +1,100 @@
+.hero-main {
+  display: flex;
+  position: relative;
+  margin: 10px 20px;
+  transition: all 0.4s ease-in-out;
+}
+.hero-main:hover {
+  transform: scale(1.01);
+}
+.hero-headline {
+  color: white;
+  position: absolute;
+  font-style: italic;
+  font-size: 60px;
+  left: 40%;
+  top: 50%;
+}
+.hero-tagline {
+  color: white;
+  font-style: italic;
+  font-size: 40px;
+  position: absolute;
+  left: 30%;
+  top: 60%;
+}
+
+/*About */
+.About-Header {
+  position: absolute;
+  top: 0;
+  left: 40%;
+  color: #ff1493;
+  font-size: 60px;
+}
+
+@media screen and (max-width: 62.5em) {
+  .hero-headline {
+    font-size: 60px;
+    left: 30%;
+    top: 50%;
+  }
+  .hero-tagline {
+    font-size: 40px;
+    left: 20%;
+    top: 60%;
+  }
+}
+
+@media screen and (max-width: 48.125em) {
+  .hero-headline {
+    font-size: 60px;
+    left: 20%;
+    top: 50%;
+  }
+  .hero-tagline {
+    font-size: 40px;
+    left: 12%;
+    top: 60%;
+  }
+}
+
+@media screen and (max-width: 43.75em) {
+  .hero-headline {
+    font-size: 40px;
+    left: 15%;
+    top: 50%;
+  }
+  .hero-tagline {
+    font-size: 30px;
+    left: 10%;
+    top: 60%;
+  }
+  .About-Header {
+    font-size: 30px;
+    top: 0;
+    left: 30%;
+  }
+  .li {
+    font-size: 24px;
+    color: white;
+  }
+}
+.li {
+  font-size: 30px;
+  color: white;
+}
+
+.about-background {
+  width: 100%;
+  height: 100%;
+  filter: opacity(0.8);
+  object-fit: cover;
+}
+
+@media screen and (max-width: 31.25em) {
+  .li {
+    font-size: 24px;
+    color: white;
+  }
+}

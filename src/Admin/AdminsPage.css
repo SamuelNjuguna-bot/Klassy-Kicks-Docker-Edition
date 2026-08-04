@@ -1,0 +1,93 @@
+.admin-header {
+  width: 100%;
+  overflow-y: auto;
+  max-height: 700px;
+  margin: 0 30px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+thead,
+th {
+  position: sticky;
+  top: 0;
+  background-color: rgb(210, 204, 204);
+  z-index: 1;
+}
+td {
+  text-align: center;
+}
+
+.headers {
+  position: sticky;
+  top: 0;
+  background-color: rgb(210, 204, 204);
+  z-index: 3;
+}
+.uploaded_products {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+}
+.uploaded_products_image_div {
+  width: 200px;
+  height: 200px;
+}
+.uploaded_products_image_div img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.uploaded_products_main_div {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.uploaded_products_button {
+  padding: 10px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+.uploaded_products_button:hover {
+  cursor: pointer;
+}
+.OrdersList {
+  background-color: rgb(216, 150, 183);
+  display: flex;
+  flex-direction: column;
+  margin: 10px;
+}
+
+.product_purchased_image {
+  display: flex;
+  flex-direction: row;
+  width: 100px;
+  gap: 10px;
+  align-items: center;
+}
+
+.product_purchased_image img {
+  height: inherit;
+  width: inherit;
+  object-fit: cover;
+}
+
+.adminsNav {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+  position: sticky;
+  gap: 4px;
+}
+.adminsNav Button {
+  background-color: #e34a9c;
+}
+
+.adminsNav Button:hover {
+  background-color: #fa0387;
+}
